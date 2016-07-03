@@ -1,4 +1,4 @@
-## Publish-Subscribe
+## Publish-Subscribe Implementation
 
 I've implemented the pub-sub pattern in a few of my apps to handle communication between distal components that should not have a direct dependency on each other. A common use for me is with jQuery modal dialogs. Since I don't want view logic in my domain models, I often use pub-sub to communicate with the view-model to open a dialog.
 
